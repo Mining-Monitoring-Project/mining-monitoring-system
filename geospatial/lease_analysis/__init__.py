@@ -1,0 +1,1 @@
+"""Mining lease spatial analysis."""
