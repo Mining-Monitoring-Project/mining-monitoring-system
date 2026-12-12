@@ -24,3 +24,25 @@ The project uses Python dependencies declared in `pyproject.toml`, including Geo
 python geospatial/preprocessing/ssml_tarkwa.py
 python scripts/check_beacons.py
 ```
+
+## Dependency management
+
+Use `uv` for the Python environment and dependency lockfile:
+
+```powershell
+cd "<workspace>\mining-monitoring-system"
+uv sync
+uv run python scripts/check_beacons.py
+```
+
+Do not commit virtual environments, datasets, satellite rasters, model checkpoints or local credentials.
+
+## Architecture boundaries
+
+- `backend/` — FastAPI application and service boundaries
+- `geospatial/` — acquisition, preprocessing, boundaries, tiling and validation
+- `ai/` — dataset management, training, evaluation and inference
+- `frontend/` — web or dashboard source and tests
+- `data/` — staged, generated and reference data
+- `notebooks/` — bounded exploratory experiments
+- `configs/` — non-secret configuration templates

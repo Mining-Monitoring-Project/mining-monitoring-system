@@ -3,8 +3,15 @@ name = "miningmon"
 version = "0.1.0"
 requires-python = ">=3.14"
 dependencies = [
-    "geopandas>=1.2.1",
+    "dask[distributed]>=2026.11.0",
+    "geopandas>=1.0",
+    "numpy>=2.5.5",
+    "odc-stac>=0.5.3",
     "pandas>=3.1.2",
+    "planetary-computer>=1.0.0",
     "playwright>=1.66.0",
+    "pystac-client>=0.9.1",
+    "rasterio>=1.5.2",
+    "rioxarray>=0.25.2",
     "shapely>=2.2.0",
 ]

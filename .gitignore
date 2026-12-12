@@ -1,10 +1,15 @@
-# Python
+# Python and package tooling
 __pycache__/
 *.py[cod]
+*.so
 *.egg-info/
+build/
+dist/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+.coverage
+htmlcov/
 
 # Virtual environments
 .venv/
@@ -17,6 +22,55 @@ env/
 .DS_Store
 Thumbs.db
 
-# Data and generated outputs
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+service-account*.json
+
+# Satellite rasters and imagery products
+*.tif
+*.tiff
+*.img
+*.jp2
+*.vrt
+*.ecw
+*.sid
+*.img
+*.bil
+*.bsq
+*.bip
+
+# Data and tiles
+/data/raw/sentinel_1/**
+/data/raw/sentinel_2/**
+/data/processed/composites/**
+/data/processed/seasonal/**
+/data/processed/aligned/**
+/data/processed/indices/**
+/data/tiles/**
+
+# Model artefacts and experiments
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.joblib
+*.pkl
+*.pickle
+models/checkpoints/
+checkpoints/
+ai/experiments/runs/
+
+# Generated outputs and notebooks
 *.log
 notebooks/.ipynb_checkpoints/
+*.ipynb_checkpoints/
+output/
+outputs/
+cache/
+.tmp/
